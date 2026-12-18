@@ -1,0 +1,12 @@
+Python RAG Introduction
+Python is a versatile programming language that can be used for a wide range of applications, 
+including web development, data analysis, artificial intelligence, and more. 
+In this document, we will explore the basics
+
+Key Features of Python
+Python has several key features that make it a popular choice among developers:
+1. Easy to Learn: Python has a simple syntax that is easy to read and write,
+2. Interpreted Language: Python is an interpreted language, which means that code can be run directly without the need for compilation.
+3. Extensive Libraries: Python has a vast standard library and a large ecosystem of third-party libraries that can be used to extend its functionality.
+4. Cross-Platform: Python can run on various operating systems, including Windows, macOS, and Linux.
+5. Community Support: Python has a large and active community that provides support, tutorials, and resources for

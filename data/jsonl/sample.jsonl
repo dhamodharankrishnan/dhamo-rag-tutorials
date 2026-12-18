@@ -1,0 +1,5 @@
+{"content": "Retrieval-Augmented Generation (RAG) combines an external knowledge base with a large language model to produce grounded answers.", "metadata": {"source": "rag_overview.md"}}
+{"content": "Document ingestion loads raw files such as PDFs, text files, and JSONL records into a unified Document structure with page_content and metadata.", "metadata": {"source": "ingestion_guide.md"}}
+{"content": "Text splitting breaks long documents into smaller overlapping chunks so embeddings capture focused semantic meaning.", "metadata": {"source": "chunking_strategies.md"}}
+{"content": "Embedding models like all-MiniLM-L6-v2 map text chunks into dense numerical vectors for semantic similarity search.", "metadata": {"source": "embeddings.md"}}
+{"content": "Vector databases such as ChromaDB and FAISS store embeddings and metadata for fast nearest-neighbor retrieval.", "metadata": {"source": "vector_stores.md"}}
